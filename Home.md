@@ -4,7 +4,7 @@ Alunos : Rafael Rodrigues Padilha e Peterson Henrique de Padua
 
 
 ### Video Explicação Backlog 
-* _foi criado uma playist só para ficar mais organizado _
+* PlayList : https://www.youtube.com/watch?v=dFPT2tewXNc&list=PL7mL_0AvB-9hX9bXe_Ym4hYEt3jw3A2qR&pp=gAQBiAQB
 * video com erro de voz  - https://www.youtube.com/watch?v=dFPT2tewXNc  
 * video ajustado  -https://youtu.be/4XH33uh3xQY
 
