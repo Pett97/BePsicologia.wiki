@@ -11,4 +11,6 @@ Alunos : Rafael Rodrigues Padilha e Peterson Henrique de Padua
 ### LINKS
 * Repositorio : https://github.com/Pett97/Clinica-
 * Projeto(quadro kanban) : https://github.com/users/Pett97/projects/5/views/1
-* Protótipo  tela Sistema FIGMA : https://www.figma.com/file/qZxHLT2TWRBEShyElEfVp2/BE-PSICOLOGIA?type=design&node-id=0%3A1&mode=design&t=BaNlgVLf94vz4LlM-* video Telas: https://youtu.be/sJ6g23KNXn8
+* Protótipo  tela Sistema FIGMA : https://www.figma.com/file/qZxHLT2TWRBEShyElEfVp2/BE-PSICOLOGIA?type=design&node-id=0%3A1&mode=design&t=BaNlgVLf94vz4LlM-
+
+* video Telas: https://youtu.be/sJ6g23KNXn8
