@@ -12,7 +12,8 @@ And for developers, we guarantee a robust and reliable system that meets the spe
 
 With SOFTMIND, you can rely on a comprehensive and integrated solution to optimize the management of your psychology clinic, ensuring data security and the best care for your patients.
 
-Portuguese - Brazil
+### Portuguese - Brazil
+
 Bem-vindo ao SOFTMIND, a solução completa para a gestão eficiente e segura de clínicas de psicologia. Desenvolvido com foco nas necessidades específicas de psicólogos, administradores e equipes de saúde mental, nosso software oferece uma plataforma robusta e intuitiva para garantir a segurança dos dados, o gerenciamento de pacientes e o controle de acesso autorizado.
 
 Para os administradores, proporcionamos uma tranquilidade essencial ao restringir o acesso apenas a usuários autorizados. Com recursos de autenticação e permissões personalizadas, você pode controlar quem pode acessar o sistema e quais funcionalidades estão disponíveis para cada usuário.
