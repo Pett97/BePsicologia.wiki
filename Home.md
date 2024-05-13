@@ -25,5 +25,7 @@
 
  ### [Nosso Backlog](https://github.com/Pett97/Clinica-/wiki/Video-Explaining-%E2%80%90-Backlog/_edit)
  
- Montamos também a parte visual do nosso projeto utilizando o Figma Ferramenta de colaboração para criação de protótipos digitais. 
+ Montamos também a parte visual do nosso projeto utilizando o Figma Ferramenta de colaboração para criação de protótipos digitais.
+ 
+ ### [Layout](https://github.com/Pett97/Clinica-/wiki/Screen-modeling-%E2%80%90-Modelagens-das-telas)
 </div>
