@@ -2,7 +2,7 @@
  
  Portuguese - Brazil
 
- Bem-vindo ao SOFTMIND, a solução completa para a gestão eficiente e segura de clínicas de psicologia. Desenvolvido com foco nas necessidades específicas 
+ Bem-vindo ao BePsicologia, a solução completa para a gestão eficiente e segura de clínicas de psicologia. Desenvolvido com foco nas necessidades específicas 
  de psicólogos, administradores e equipes de saúde mental, nosso software oferece uma plataforma robusta e intuitiva para garantir a segurança dos dados, 
  o gerenciamento de pacientes e o controle de acesso autorizado.
 
@@ -19,7 +19,7 @@
 
  E para os desenvolvedores, garantimos um sistema robusto e confiável que atende às necessidades específicas da prática psicológica.
 
- Com SOFTMIND, você pode confiar em uma solução completa e integrada para otimizar a gestão da sua clínica de psicologia, garantindo a segurança dos 
+ Com BePsicologia, você pode confiar em uma solução completa e integrada para otimizar a gestão da sua clínica de psicologia, garantindo a segurança dos 
  dados 
  e o melhor atendimento aos seus pacientes.
 
