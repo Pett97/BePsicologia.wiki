@@ -1,16 +1,28 @@
-# Welcome to the Clinica- wiki!
+Welcome to SOFTMIND, the comprehensive solution for efficient and secure management of psychology clinics. Developed with a focus on the specific needs of psychologists, administrators, and mental health teams, our software provides a robust and intuitive platform to ensure data security, patient management, and authorized access control.
 
-Alunos : Rafael Rodrigues Padilha e Peterson Henrique de Padua 
+For administrators, we provide essential peace of mind by restricting access only to authorized users. With authentication features and customized permissions, you can control who can access the system and which functionalities are available to each user.
 
+As a user, your security and privacy are our top priorities. We implement security measures to ensure that your data is protected against unauthorized access. Your records and personal information are kept confidential and are only accessible to duly authorized professionals.
 
-### Video Explicação Backlog 
-* PlayList : https://www.youtube.com/watch?v=dFPT2tewXNc&list=PL7mL_0AvB-9hX9bXe_Ym4hYEt3jw3A2qR&pp=gAQBiAQB
-* video com erro de voz  - https://www.youtube.com/watch?v=dFPT2tewXNc  
-* video ajustado  -https://youtu.be/4XH33uh3xQY
+For psychologists, we offer a powerful tool to manage patients and their records efficiently. You can easily register new patients, record their complete history, and track their progress over time.
 
-### LINKS
-* Repositorio : https://github.com/Pett97/Clinica-
-* Projeto(quadro kanban) : https://github.com/users/Pett97/projects/5/views/1
-* Protótipo  tela Sistema FIGMA : https://www.figma.com/file/qZxHLT2TWRBEShyElEfVp2/BE-PSICOLOGIA?type=design&node-id=0%3A1&mode=design&t=BaNlgVLf94vz4LlM-
+For secretaries, we simplify the process of managing clients and appointments.
 
-* video Telas: https://youtu.be/sJ6g23KNXn8
+And for developers, we guarantee a robust and reliable system that meets the specific needs of psychological practice.
+
+With SOFTMIND, you can rely on a comprehensive and integrated solution to optimize the management of your psychology clinic, ensuring data security and the best care for your patients.
+
+Portuguese - Brazil
+Bem-vindo ao SOFTMIND, a solução completa para a gestão eficiente e segura de clínicas de psicologia. Desenvolvido com foco nas necessidades específicas de psicólogos, administradores e equipes de saúde mental, nosso software oferece uma plataforma robusta e intuitiva para garantir a segurança dos dados, o gerenciamento de pacientes e o controle de acesso autorizado.
+
+Para os administradores, proporcionamos uma tranquilidade essencial ao restringir o acesso apenas a usuários autorizados. Com recursos de autenticação e permissões personalizadas, você pode controlar quem pode acessar o sistema e quais funcionalidades estão disponíveis para cada usuário.
+
+Como usuário, sua segurança e privacidade são nossas prioridades. Implementamos medidas de segurança para que seus dados estejam protegidos contra acessos não autorizados. Seus prontuários e informações pessoais são mantidos em sigilo e só são acessíveis por profissionais devidamente autorizados.
+
+Para psicólogos, oferecemos uma ferramenta poderosa para gerenciar pacientes e seus registros de forma eficiente. Você pode facilmente cadastrar novos pacientes, registrar seu histórico completo e acompanhar suas evoluções ao longo do tempo.
+
+Como secretário, simplificamos o processo de gerenciamento de clientes e agendamentos.
+
+E para os desenvolvedores, garantimos um sistema robusto e confiável que atende às necessidades específicas da prática psicológica.
+
+Com SOFTMIND, você pode confiar em uma solução completa e integrada para otimizar a gestão da sua clínica de psicologia, garantindo a segurança dos dados e o melhor atendimento aos seus pacientes.
