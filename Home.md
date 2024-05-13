@@ -1,24 +1,5 @@
 <div style="text-align: justify;">
- Welcome to SOFTMIND, the comprehensive solution for efficient and secure management of psychology clinics. Developed with a focus on the specific needs 
- of psychologists, administrators, and mental health teams, our software provides a robust and intuitive platform to ensure data security, patient 
- management, and authorized access control.
-
- For administrators, we provide essential peace of mind by restricting access only to authorized users. With authentication features and customized 
- permissions, you can control who can access the system and which functionalities are available to each user.
-
- As a user, your security and privacy are our top priorities. We implement security measures to ensure that your data is protected against unauthorized 
- access. Your records and personal information are kept confidential and are only accessible to duly authorized professionals.
-
- For psychologists, we offer a powerful tool to manage patients and their records efficiently. You can easily register new patients, record their 
- complete history, and track their progress over time.
-
- For secretaries, we simplify the process of managing clients and appointments.
-
- And for developers, we guarantee a robust and reliable system that meets the specific needs of psychological practice.
-
- With SOFTMIND, you can rely on a comprehensive and integrated solution to optimize the management of your psychology clinic, ensuring data security and 
- the best care for your patients.
-
+ 
  Portuguese - Brazil
 
  Bem-vindo ao SOFTMIND, a solução completa para a gestão eficiente e segura de clínicas de psicologia. Desenvolvido com foco nas necessidades específicas 
