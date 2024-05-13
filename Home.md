@@ -42,6 +42,7 @@
  dados 
  e o melhor atendimento aos seus pacientes.
 
-### [backlog](https://github.com/Pett97/Clinica-/wiki/Video-Explaining-%E2%80%90-Backlog/_edit)
-
+ ### [Nosso Backlog](https://github.com/Pett97/Clinica-/wiki/Video-Explaining-%E2%80%90-Backlog/_edit)
+ 
+ Montamos também a parte visual do nosso projeto utilizando o Figma Ferramenta de colaboração para criação de protótipos digitais. 
 </div>
