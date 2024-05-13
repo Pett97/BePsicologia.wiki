@@ -14,10 +14,14 @@ And for developers, we guarantee a robust and reliable system that meets the spe
 
 With BePsychology, you can rely on a complete and integrated solution to optimize the management of your psychology clinic, ensuring data security and the best care for your patients.
 
-Our Backlog
+### [Our Backlog](https://github.com/Pett97/Clinica-/wiki/Video-Explaining-%E2%80%90-Backlog/_edit)
+
 We have also developed the visual part of our project using Figma - a collaboration tool for creating digital prototypes.
- 
---------------------------------------------------------------------Portuguese - Brazil------------------------------------------------------------------
+### [Layout](https://github.com/Pett97/Clinica-/wiki/Screen-modeling-%E2%80%90-Modelagens-das-telas)
+
+*** 
+Portuguese - Brazil
+
 
  Bem-vindo ao BePsicologia, a solução completa para a gestão eficiente e segura de clínicas de psicologia. Desenvolvido com foco nas necessidades específicas 
  de psicólogos, administradores e equipes de saúde mental, nosso software oferece uma plataforma robusta e intuitiva para garantir a segurança dos dados, 
