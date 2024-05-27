@@ -19,6 +19,9 @@ With BePsychology, you can rely on a complete and integrated solution to optimiz
 We have also developed the visual part of our project using Figma - a collaboration tool for creating digital prototypes.
 ### [Layout](https://github.com/Pett97/Clinica-/wiki/Screen-modeling-%E2%80%90-Modelagens-das-telas)
 
+logical modeling of the bank 
+### [model](https://github.com/Pett97/BePsicologia/wiki/logical-modeling-of-the-bank-%E2%80%90--modelagem-logica-do-banco)
+
 *** 
 Portuguese - Brazil
 
@@ -49,4 +52,8 @@ Portuguese - Brazil
  Montamos também a parte visual do nosso projeto utilizando o Figma Ferramenta de colaboração para criação de protótipos digitais.
  
  ### [Layout](https://github.com/Pett97/Clinica-/wiki/Screen-modeling-%E2%80%90-Modelagens-das-telas)
+
+
+modelagem logica do bancok 
+### [modelo](https://github.com/Pett97/BePsicologia/wiki/logical-modeling-of-the-bank-%E2%80%90--modelagem-logica-do-banco)
 </div>
