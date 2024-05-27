@@ -16,11 +16,11 @@ With BePsychology, you can rely on a complete and integrated solution to optimiz
 
 ### [Our Backlog](https://github.com/Pett97/Clinica-/wiki/Video-Explaining-%E2%80%90-Backlog/_edit)
 
-We have also developed the visual part of our project using Figma - a collaboration tool for creating digital prototypes.
-### [Layout](https://github.com/Pett97/Clinica-/wiki/Screen-modeling-%E2%80%90-Modelagens-das-telas)
 
-logical modeling of the bank 
-### [model](https://github.com/Pett97/BePsicologia/wiki/logical-modeling-of-the-bank-%E2%80%90--modelagem-logica-do-banco)
+### We have also developed the visual part of our project using Figma - a collaboration tool for creating digital prototypes. [Layout](https://github.com/Pett97/Clinica-/wiki/Screen-modeling-%E2%80%90-Modelagens-das-telas)
+
+### logical modeling of the [bank](https://github.com/Pett97/BePsicologia/wiki/logical-modeling-of-the-bank-%E2%80%90--modelagem-logica-do-banco) 
+ 
 
 *** 
 Portuguese - Brazil
@@ -49,11 +49,9 @@ Portuguese - Brazil
 
  ### [Nosso Backlog](https://github.com/Pett97/Clinica-/wiki/Video-Explaining-%E2%80%90-Backlog/_edit)
  
- Montamos também a parte visual do nosso projeto utilizando o Figma Ferramenta de colaboração para criação de protótipos digitais.
+ ### Montamos também a parte visual do nosso projeto utilizando o Figma Ferramenta de colaboração para criação de protótipos digitais. [Layout](https://github.com/Pett97/Clinica-/wiki/Screen-modeling-%E2%80%90-Modelagens-das-telas)
  
- ### [Layout](https://github.com/Pett97/Clinica-/wiki/Screen-modeling-%E2%80%90-Modelagens-das-telas)
+  
 
-
-modelagem logica do bancok 
-### [modelo](https://github.com/Pett97/BePsicologia/wiki/logical-modeling-of-the-bank-%E2%80%90--modelagem-logica-do-banco)
+ ### modelagem logica do [banco](https://github.com/Pett97/BePsicologia/wiki/logical-modeling-of-the-bank-%E2%80%90--modelagem-logica-do-banco)
 </div>
